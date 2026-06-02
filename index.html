@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando Alves | Desenvolvedor Fullstack</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Header com Tailwind -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <!-- Logo e Título em linha separada -->
+        <div class="flex justify-between items-center px-4 md:px-12 py-3">
+            <div class="flex items-center gap-3">
+                <img src="Images/images (1).png" alt="icon" class="h-12 w-12 object-contain">
+                <h1 class="text-lg font-bold hidden sm:block" style="color: #366899;">Fernando Alves</h1>
+            </div>
+
+            <!-- Botão Hamburger Mobile -->
+            <button id="botao-menu-mobile" class="md:hidden flex flex-col gap-1.5 w-12 h-12 justify-center items-center focus:outline-none">
+                <span class="block w-7 h-0.5 transition-all duration-300" style="background-color: #366899;"></span>
+                <span class="block w-7 h-0.5 transition-all duration-300" style="background-color: #366899;"></span>
+                <span class="block w-7 h-0.5 transition-all duration-300" style="background-color: #366899;"></span>
+            </button>
+        </div>
+
+        <!-- Menu Desktop separado com espaçamento -->
+        <nav class="hidden md:flex gap-4 px-4 md:px-12 py-3 border-t" style="border-color: #f0f0f0;">
+            <a href="#secao-inicio" class="px-4 py-2 text-sm font-medium rounded-lg transition-all border-b-2" style="color: #366899; border-bottom: 2px solid transparent;" onmouseover="this.style.borderBottom='2px solid #366899'; this.style.color='#2a5278'" onmouseout="this.style.borderBottom='2px solid transparent'; this.style.color='#366899'">home</a> 
+            <a href="#secao-sobre" class="px-4 py-2 text-sm font-medium rounded-lg transition-all border-b-2" style="color: #366899; border-bottom: 2px solid transparent;" onmouseover="this.style.borderBottom='2px solid #366899'; this.style.color='#2a5278'" onmouseout="this.style.borderBottom='2px solid transparent'; this.style.color='#366899'">sobre mim</a> 
+            <a href="#secao-portfolio" class="px-4 py-2 text-sm font-medium rounded-lg transition-all border-b-2" style="color: #366899; border-bottom: 2px solid transparent;" onmouseover="this.style.borderBottom='2px solid #366899'; this.style.color='#2a5278'" onmouseout="this.style.borderBottom='2px solid transparent'; this.style.color='#366899'">portfólio</a>
+            <a href="#secao-contato" class="px-4 py-2 text-sm font-medium rounded-lg transition-all border-b-2" style="color: #366899; border-bottom: 2px solid transparent;" onmouseover="this.style.borderBottom='2px solid #366899'; this.style.color='#2a5278'" onmouseout="this.style.borderBottom='2px solid transparent'; this.style.color='#366899'">contato</a>
+        </nav>
+
+        <!-- Modal Menu Mobile Tela Cheia -->
+        <div id="menu-mobile" class="hidden fixed inset-0 z-40" style="background: linear-gradient(135deg, #366899 0%, #2a5278 100%);">
+            <button id="botao-fechar-menu" class="absolute top-6 right-6 text-white text-4xl font-light hover:text-gray-200 transition-colors">&times;</button>
+            
+            <nav class="flex flex-col items-center justify-center h-screen gap-12">
+                <a href="#secao-inicio" class="text-3xl font-bold text-white hover:text-gray-200 transition-colors">home</a> 
+                <a href="#secao-sobre" class="text-3xl font-bold text-white hover:text-gray-200 transition-colors">sobre mim</a> 
+                <a href="#secao-portfolio" class="text-3xl font-bold text-white hover:text-gray-200 transition-colors">portfólio</a>
+                <a href="#secao-contato" class="text-3xl font-bold text-white hover:text-gray-200 transition-colors">contato</a>
+            </nav>
+        </div>
+    </header>
+    <div id="content">
+    <main>
+    <!-- Seção Hero -->
+        <section id="secao-inicio" class="px-4 md:px-12 py-12 md:py-20 bg-white">
+            <div class="flex flex-col md:flex-row justify-around items-center gap-12 max-w-7xl mx-auto">
+                <div class="flex flex-col gap-6 md:max-w-md">
+                    <p class="font-mono text-sm text-gray-600">//desenvolvedor fullstack</p>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-gray-900">
+                        Olá, eu sou <br> <span style="color: #366899;">Fernando Alves</span>
+                    </h1>
+                    <p class="text-base md:text-lg text-gray-700 leading-relaxed">
+                        Seja bem-vindo! Eu sou um estudante de ciências da computação apaixonado por programação e desafios complexos!
+                    </p>
+                    <a href="#secao-sobre" class="w-fit px-6 py-3 text-white font-bold rounded-lg transition-all hover:-translate-y-1" style="background-color: #366899;" onmouseover="this.style.backgroundColor='#2a5278'" onmouseout="this.style.backgroundColor='#366899'">
+                        Saiba mais sobre mim
+                    </a>
+                    <div class="flex gap-4">
+                        <a href="https://github.com/FernandoAlvesn" target="_blank" class="p-2 rounded-lg hover:border-gray-900 transition-all hover:-translate-y-1" style="border: 2px solid #999;" onmouseover="this.style.backgroundColor='#333'; this.style.borderColor='#333'" onmouseout="this.style.backgroundColor='transparent'; this.style.borderColor='#999'">
+                            <img src="Images/Giticon.png" class="w-6 h-6" alt="GitHub">
+                        </a>
+                        <a href="https://www.linkedin.com/in/fernando-alves-de-melo-neto-5a8a7a272/" target="_blank" class="p-2 rounded-lg transition-all hover:-translate-y-1" style="border: 2px solid #999;" onmouseover="this.style.backgroundColor='#366899'; this.style.borderColor='#366899'" onmouseout="this.style.backgroundColor='transparent'; this.style.borderColor='#999'">
+                            <img src="Images/linkedin-removebg-preview.png" class="w-6 h-6" alt="LinkedIn">
+                        </a>
+                    </div>
+                </div>
+        
+                <div class="hidden md:block">
+                    <img src="Images/Home_art 1.jpg" class="w-96 h-auto object-contain" alt="Fernando Alves illustration">
+                </div>
+            </div>
+        </section>
+        <!-- Seção Sobre -->
+        <section id="secao-sobre" class="px-4 md:px-12 py-12 md:py-20" style="background-color: #e0e1dd;">
+            <div class="flex flex-col md:flex-row gap-6 md:gap-12 max-w-6xl mx-auto">
+                <!-- Sobre eu -->
+                <div class="flex flex-col items-center gap-6 md:flex-1">
+                    <p class="font-mono text-sm text-gray-600">//sobre mim</p>
+                    <img src="Images/1712800495403.jpg" class="w-36 h-36 rounded-2xl object-cover border-4 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all" style="border-color: #366899;">
+                    <h1 class="text-2xl font-bold" style="color: #366899;">Fernando Alves</h1>
+                    <p class="text-center text-gray-700 leading-relaxed">
+                        Olá! Sou Fernando Alves, natural de Maceió/AL. Atualmente, sou estudante do 2º período de Ciência da Computação na UFAL (Campus A.C. Simões), onde busco aprofundar meus conhecimentos práticos em tecnologia e desenvolvimento.
+                    </p>
+                </div>
+
+                <!-- Hard Skills -->
+                <div class="flex flex-col gap-6 md:flex-1">
+                    <h1 class="text-2xl font-bold pb-3" style="color: #366899; border-bottom: 2px solid #366899;">Hard Skills</h1>
+                    <div class="space-y-8 p-6 rounded-lg" style="background-color: rgba(54, 104, 153, 0.05); border-left: 4px solid #366899;">
+                        <!-- Skill C -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-lg font-bold" style="color: #366899;">C</h3>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full" style="color: #366899; background-color: rgba(54, 104, 153, 0.2);">Intermediário</span>
+                            </div>
+                            <div class="w-full bg-gray-300 rounded-full h-3 overflow-hidden">
+                                <div class="h-full transition-all" style="background: linear-gradient(90deg, #366899, #2a5278); width: 70%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill HTML -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-lg font-bold" style="color: #366899;">HTML</h3>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full" style="color: #366899; background-color: rgba(54, 104, 153, 0.2);">Iniciante</span>
+                            </div>
+                            <div class="w-full bg-gray-300 rounded-full h-3 overflow-hidden">
+                                <div class="h-full transition-all" style="background: linear-gradient(90deg, #366899, #2a5278); width: 40%;"></div>
+                            </div>
+                        </div>
+
+                        <!-- Skill CSS -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-lg font-bold" style="color: #366899;">CSS</h3>
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full" style="color: #366899; background-color: rgba(54, 104, 153, 0.2);">Iniciante</span>
+                            </div>
+                            <div class="w-full bg-gray-300 rounded-full h-3 overflow-hidden">
+                                <div class="h-full transition-all" style="background: linear-gradient(90deg, #366899, #2a5278); width: 35%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        </section>
+        <!-- Seção Portfolio -->
+        <section class="px-4 md:px-12 py-12 md:py-20 bg-white" id="secao-portfolio">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row gap-8 mb-12">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-900">
+                        Meu <br><span style="color: #366899;">Portfolio</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 md:self-end">Esses são alguns dos meus projetos</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Projeto 1 -->
+                    <div class="bg-white border-2 rounded-xl p-6 hover:shadow-lg hover:-translate-y-1 transition-all" style="border-color: #ddd;" onmouseover="this.style.borderColor='#366899'" onmouseout="this.style.borderColor='#ddd'">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900">Website</h3>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full" style="color: #366899; background-color: rgba(54, 104, 153, 0.2);">Em Andamento</span>
+                        </div>
+                        <p class="text-gray-600">Desenvolvendo uma aplicação website que está em andamento</p>
+                    </div>
+
+                    <!-- Projeto 2 -->
+                    <div class="bg-white border-2 rounded-xl p-6 hover:shadow-lg hover:-translate-y-1 transition-all" style="border-color: #ddd;" onmouseover="this.style.borderColor='#366899'" onmouseout="this.style.borderColor='#ddd'">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-2xl font-bold text-gray-900">Projeto 2</h3>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-full" style="color: #366899; background-color: rgba(54, 104, 153, 0.2);">Projetos Futuros</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Descrição do projeto em desenvolvimento</p>
+                        <a href="#" class="inline-block font-semibold transition-colors" style="color: #366899;" onmouseover="this.style.color='#2a5278'" onmouseout="this.style.color='#366899'">Ver Projeto →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section class="px-4 md:px-12 py-12 md:py-20 bg-gray-100" id="secao-contato">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+                        Entre em <span style="color: #366899;">Contato</span>
+                    </h1>
+                    <p class="text-lg text-gray-600">Envie uma mensagem e responderei assim que possível</p>
+                </div>
+
+                <form id="formulario-contato" class="bg-white rounded-lg shadow-lg p-8 md:p-12">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <!-- Nome -->
+                        <div class="flex flex-col gap-2">
+                            <label for="campo-nome" class="font-semibold" style="color: #366899;">Nome Completo</label>
+                            <input type="text" id="campo-nome" name="name" required class="px-4 py-3 border-2 rounded-lg focus:outline-none transition-all" style="border-color: #ddd;" onmouseover="this.style.borderColor='#366899'" onmouseout="this.style.borderColor='#ddd'" onfocus="this.style.borderColor='#366899'">
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex flex-col gap-2">
+                            <label for="campo-email" class="font-semibold" style="color: #366899;">Email</label>
+                            <input type="email" id="campo-email" name="email" required class="px-4 py-3 border-2 rounded-lg focus:outline-none transition-all" style="border-color: #ddd;" onmouseover="this.style.borderColor='#366899'" onmouseout="this.style.borderColor='#ddd'" onfocus="this.style.borderColor='#366899'">
+                        </div>
+                    </div>
+
+                    <!-- Assunto -->
+                    <div class="flex flex-col gap-2 mb-6">
+                        <label for="campo-assunto" class="font-semibold" style="color: #366899;">Assunto</label>
+                        <input type="text" id="campo-assunto" name="subject" required class="px-4 py-3 border-2 rounded-lg focus:outline-none transition-all" style="border-color: #ddd;" onmouseover="this.style.borderColor='#366899'" onmouseout="this.style.borderColor='#ddd'" onfocus="this.style.borderColor='#366899'">
+                    </div>
+
+                    <!-- Mensagem -->
+                    <div class="flex flex-col gap-2 mb-8">
+                        <label for="campo-mensagem" class="font-semibold" style="color: #366899;">Mensagem</label>
+                        <textarea id="campo-mensagem" name="message" rows="6" required class="px-4 py-3 border-2 rounded-lg focus:outline-none transition-all resize-none" style="border-color: #ddd;" onmouseover="this.style.borderColor='#366899'" onmouseout="this.style.borderColor='#ddd'" onfocus="this.style.borderColor='#366899'"></textarea>
+                    </div>
+
+                    <!-- Botão Enviar -->
+                    <button type="submit" class="w-full md:w-auto px-8 py-3 text-white font-bold rounded-lg transition-all hover:-translate-y-1" style="background-color: #366899;" onmouseover="this.style.backgroundColor='#2a5278'" onmouseout="this.style.backgroundColor='#366899'">
+                        Enviar Mensagem
+                    </button>
+
+                    <!-- Mensagem de sucesso (oculta por padrão) -->
+                    <div id="mensagem-sucesso" class="hidden mt-4 p-4 rounded-lg text-white font-semibold" style="background-color: #28a745;">
+                        ✓ Mensagem enviada com sucesso! Entraremos em contato em breve.
+                    </div>
+
+                    <!-- Mensagem de erro (oculta por padrão) -->
+                    <div id="mensagem-erro" class="hidden mt-4 p-4 rounded-lg text-white font-semibold" style="background-color: #dc3545;">
+                        ✗ Erro ao enviar mensagem. Tente novamente.
+                    </div>
+                </form>
+
+                <!-- Informações de Contato -->
+                <div class="grid md:grid-cols-1 gap-8 mt-12 hidden">
+                    <!-- Removidos: Email, Localização, Telefone -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white py-8">
+            <div class="max-w-6xl mx-auto px-4 md:px-12">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Fernando Alves</h3>
+                        <p class="text-gray-400">Desenvolvedor Fullstack | Estudante de Ciência da Computação</p>
+                    </div>
+
+                    <div class="flex gap-6">
+                        <a href="https://github.com/FernandoAlvesn" target="_blank" class="text-gray-400 hover:text-white transition-colors">GitHub</a>
+                        <a href="https://www.linkedin.com/in/fernando-alves-de-melo-neto-5a8a7a272/" target="_blank" class="text-gray-400 hover:text-white transition-colors">LinkedIn</a>
+                        <a href="#secao-contato" class="text-gray-400 hover:text-white transition-colors">Contato</a>
+                    </div>
+                </div>
+
+                <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                    <p>&copy; 2026 Fernando Alves. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+    
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
